@@ -1,0 +1,1302 @@
+
+css
+----
+CSS, which stands for Cascading Style Sheets, is a style sheet language used in web development to describe
+ the presentation and formatting of a document written in a markup language, most commonly HTML. 
+
+It defines how HTML elements are displayed on screen, paper, or in other media
+
+version 3 
+
+extension -> .css
+
+html -> index.html 
+css -> style.css 
+
+
+Three ways to insert css 
+-----------------------------
+1.inline 
+2.internal
+3.external
+
+1.inline 
+-----------
+an inline css use the style attribute of an html element . 
+style attribute is a global attribute .
+It is used to apply a unique style to a single html element . 
+It has a 1st priority
+
+syntax
+---------
+<tag  style = "propertyname : value;">content </tag>
+
+
+
+2.internal 
+------------
+it uses the style tag inside the head tag . 
+
+It is used to apply a style for a single html page 
+
+
+2 -> priority 
+
+syntax
+-------
+<head>
+
+	<style>
+		selector {
+			propertyname:value;
+
+			}
+	</style>
+
+</head>
+
+
+
+iii)external
+------------
+To use an external style sheet , add a link tag inside the head tag
+It is used to apply a style for many html page .
+In external css the file must not contains any html code.
+3rd priority
+ 
+syntax
+-------
+<head>
+
+	<link  rel="stylesheet"   href="path"  >
+</head>
+
+css file 
+-----------
+selector {
+
+	propertyname:value;
+}
+
+
+=================================================================
+css selectors 
+---------------
+a css selectors used to select the html element you want to style.
+
+5 types 
+-----------
+1.simple 
+2.universal 
+3.combinator 
+4.pseudo-class 
+5.pseudo-element
+
+
+1.simple 
+-----------
+i)element 
+ii)id
+iii)class
+iv)group
+
+inline , id , class , universal 
+
+1.element selector 
+----------------------
+It select the html element based on the element name(or) tag name . 
+3rd priority
+
+syntax 
+---------
+element name {
+	styles 
+}
+
+
+
+2.id 
+-----
+it uses the id attribute to select the html element. 
+to select the element with id , write a hash(#idname).
+it is used to select one unique element and it is used to apply a unique style for that element . 
+1st priority
+
+syntax
+----------
+#idname{
+
+	style
+
+}
+
+iii)class
+----------
+it uses class attribute to select the html element . 
+to select the element with class , write a dot(.classname)
+it is used to apply a similar style for more than one element  and it is also used to select the more than 
+one elements. 
+
+2nd priority 
+
+
+syntax
+----------
+.classname{
+
+	styles
+}
+
+
+iv)group 
+-----------
+
+tagname (or) id (or) class , tag , tag {
+
+	styles 
+
+}
+
+ex
+----
+
+table,td,th{
+
+
+}
+
+
+
+=============================================================
+2.universal selector 
+-------------------------
+it select all the html element on the page . 
+symbol ---> * 
+it is used to change the default setting  and apply a default styles for all the element in the page. 
+it has the last priority
+
+syntax
+---------
+*{
+	styles
+}
+
+===============================================================
+attribute selector 
+------------------------
+syntax
+----------
+
+tagname[attributename ="atributevalue"]{
+
+
+}
+
+==============================================================================
+3.combinator 
+----------------
+combinator defines the relationship between the elements . 
+
+types 
+------
+1.descendant 
+2.child 
+3.adjacent 
+4.general sibling 
+
+1.descendant 
+------------------
+It select all the element that are descendant of a specified element  
+
+child and grandchild 
+
+symbol : space 
+
+syntax
+---------
+tag(select)  tag(select){
+
+	styles
+}
+
+=============================================================
+2.child 
+---------
+It select all the element that are children of  a specified element .
+synbom-->   > 
+syntax
+--------
+tag > tag {
+
+ styles
+}
+
+=========================================
+3.adjacent 
+=========
+it is used to select an element that is directly placed after specified element. 
+
+one sibling --> (next element sibling) 
+
+symbol : + 
+
+
+syntax
+--------
+tag + tag{
+
+
+}
+===============================================================
+4.general sibling
+------------
+it select all the element that are next sibling of a specified element. 
+
+
+symbol : ~
+
+syntax
+---------
+tag ~ tag{
+
+
+}
+====================================================================
+BOX MODEL 
+------------------
+In CSS, the term "box model" is used when talking about design and layout.
+
+The CSS box model is essentially a box that wraps around every HTML element. It consists of: content, padding, 
+borders and margins.
+
+Explanation of the different parts:
+------------------------------------------------
+Content - The content of the box, where text and images appear
+Padding - Clears an area around the content. The padding is transparent
+Border - A border that goes around the padding and content
+Margin - Clears an area outside the border. The margin is transparent
+
+===========================================================================================
+border property 
+-------------------
+1.border-style 
+2.border-width 
+3.border-color 
+4.border-sides 
+
+1.border-style 
+----------------
+dotted 
+solid 
+dashed 
+double 
+groove 
+ridge 
+inset 
+outset 
+none 
+hidden 
+
+
+*border-style: dotted dashed solid double
+top right bottom left 
+
+*border-style : dotted dashed double 
+top  right/left   bottom   
+
+*border-style:dashed double 
+top/bottom    right /left 
+
+*border-style : dotted 
+four sides 
+
+
+
+4 sides 
+-----------
+1.border-right-style
+2.border-left-style 
+3.border-top-style
+4.border-bottom-style 
+
+
+
+
+2.border-width 
+------------------
+px 
+medium 
+thick 
+
+3.border-color 
+------------------
+border-color:colorname;
+
+
+shorthand property 
+------------------------
+border:width  style  color; 
+
+=======================================================================
+border-radius 
+-------------------
+values : px , % 
+
+*border-radius: 10px 
+four sides 
+
+*border-radius : 10px 5px 2px 4px 
+top-left   top-right   bottom-right    bottom-left 
+
+
+*border-radius: 10px 5px 10px 
+top-left     top-right/bottom-left     bottom-right 
+
+
+*border-radius : 10px 5px 
+
+top-left/bottom-right    top-right/bottom-left
+
+=================================================================
+padding 
+------------
+It takes space inside the border and outside the content . 
+
+values - > %,px 
+
+padding-top
+padding-left
+padding-bottom
+paddig-right
+
+shorthand property 
+---------------------------
+padding : values; 
+
+
+*padding : 20px 
+four sides 
+
+*padding : 20px 30px 
+top/bottom  right/left 
+
+*padding : 20px 10px 30px
+top    right/left   bottom 
+
+*padding:10px 20px 3px 5px 
+top right bottom left 
+
+
+===========================================================================
+margin 
+----------
+It takes space outside the border 
+
+%,px 
+
+margin-top
+margin-right
+margin-bottom
+margin-left
+
+shorthand property : margin 
+---------------------------------
+
+*margin : 20px 
+four sides 
+
+*margin  : 20px 30px 
+top/bottom  right/left 
+
+*margin : 20px 10px 30px
+top  right/left bottom 
+
+*margin :10px 20px 3px 5px 
+top right bottom left 
+
+
+example 
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+        }
+        p{
+           /*border-style: double; 
+           border-width: 2px;
+           border-color: aquamarine; */
+           border:2px dotted rgb(16, 146, 53);
+           padding:10px 0px 10px 10px;
+           margin: 5px;
+           color: rgba(173, 6, 34,0.5);
+        }
+        #container{
+            /* background-color: aqua; */
+            width: 60%;
+            margin: auto;
+        }
+        /* div{
+            border: 1px solid black;
+            width: 120px;
+            height: 120px;
+         border-radius:  10px 0px 10px; 
+             border-radius: 60px; 
+           
+        }*/
+    </style>
+</head>
+<body>
+    
+   <div id="container">
+    <p>Border Property </p>
+    <p>padding property</p>
+    <div>
+        <button>smile</button>
+        <button>smile</button>
+        <button>smile</button>
+    </div>
+   </div>
+</body>
+</html>
+
+=========================================================================
+color 
+------
+1.color:colorname 
+2.color:rgb() 
+3.color:rgba ()
+hsl
+hsla
+hex
+
+
+2.rgb 
+------
+red green blue 
+
+syntax
+---------
+color : rgb(value,value,value)
+0-255
+
+
+0,0,0 --> black 
+255,255,255 -->white 
+255,0,0  --> red
+0,255,0  --> green 
+0,0,255 --> blue 
+
+
+3.rgba 
+---------
+red green blue alpha (0.0 - 1.0 ) 
+
+it is used to apply transparency or blur 
+========================================================================
+text property 
+-------------------
+1.color 
+2.Text allignment 
+	text-align  --> right , left , center ,justify
+	direction  ---> rtl , ltr
+3.text decoration
+ 
+i)text-decoration-line 
+	none 
+	underline 
+	overline 
+	line-through 
+ii)text-decoration-color   
+iii)text-decoration-style  --> boder style
+iv)text-decoration-thickness  ---> px , % 
+
+
+shorthand property 
+-------------------------
+text-decoration : line color style thickness
+
+
+4)text transform 
+--------------------
+i)text transform : 
+	uppercase 
+	lowercase 
+	capitalize 
+
+5)text spacing 
+----------------
+i)text-indent --> px
+ii)letter-spacing -->px 
+iii)word-spacing --> px
+iv)line-height -> point values 
+
+
+6)text-shadow 
+-------------------
+it adds shadow to text 
+
+you only specify the horizontal and vertical shadow .
+
+
+i)text-shadow : 2px(hori)  2px (verti)
+ii) text-shadow : 2px 2px red 
+iii)text-shadow : 2px 2px 1px(blur) red
+
+
+x (hori)-->  right (+)/ left (-) 
+y(verti)-->  top (-)  / bottom (+) 
+
+
+
+================================================================
+Box shadow 
+--------------
+you only specify the horizontal and vertical shadow .
+
+
+i)box-shadow : 2px(hori)  2px (verti)
+ii) box-shadow : 2px 2px red 
+iii)box-shadow : 2px 2px 1px(blur) red
+
+===============================================================
+font property 
+-----------------
+1.font-size  --> px , %
+2.font-family  
+3.font-style  ---> italic , normal
+4.font-weight  ---> bold , bolder , >500
+
+example 
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align:center;
+            /* text-decoration-line: underline overline ;
+            text-decoration-color: purple;
+            text-decoration-style: dotted;
+            text-decoration-thickness: 5px; */
+            text-decoration: underline red double 4px;
+
+        }
+        p{
+            text-align: justify;
+            text-transform: capitalize;
+            text-indent: 80px;
+            letter-spacing: 2px;
+            word-spacing: 5px;
+            line-height: 3
+        }
+        a{
+            text-decoration-line: none;
+            font-size: 25px;
+            font-weight: 600;
+            font-style: italic;
+            font-family: monospace;
+        }
+        h2{
+            letter-spacing: 2px;
+            color: rgb(128, 6, 6);
+            text-shadow: 4px 3px 2px  rgb(107, 107, 107);
+        }
+        #box{
+            width: 120px;
+            height: 120px;
+            border: 1px solid rgb(95, 3, 3);
+            /* box-shadow: 4px 3px 2px  rgb(107, 107, 107); */
+            box-shadow: 0px 0px 8px rgb(108, 108, 108);
+        }
+    </style>
+</head>
+<body>
+    <h1>Text Property</h1>
+    <a href="#">Anchor tag</a>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem vel magnam et aut aperiam, animi laboriosam iure atque optio consectetur odit rerum voluptatum 
+        quas pariatur vero neque accusantium tempora distinctio.
+    </p>
+
+    <h2>Text Shadow</h2>
+
+    <div id="box">
+
+    </div>
+</body>
+</html>
+
+================================================================
+display property 
+-------------------
+display : none , block , inline , inline-block 
+
+example 
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: white;
+            background-color: black;
+            display: inline;
+        }
+        a{
+            display: block;
+            color: white;
+            background-color: rgb(172, 71, 20);
+
+        }
+h1{
+    display: none;
+}
+    </style>
+</head>
+<body>
+    
+    <p>Paragraph</p>
+    <h1>Heading</h1>
+    <a href="#">Anchor</a>
+   
+    <div>  80%
+        <div class="child"> 30%
+
+        </div>
+    </div>
+    <p></p>
+</body>
+</html>
+===============================================================
+css units 
+-----------
+2 types of units 
+-------------------
+1.absolute 
+------------
+The absolute length units are fixed and a length expressed in any of these will appear as exactly that size.
+
+Absolute length units are not recommended for use on screen, because screen sizes vary so much. However,
+ they can be used if the output medium is known, such as for print layout.
+
+ex: px 
+
+2.relative 
+-----------
+Relative length units specify a length relative to another length property. Relative length units scale better 
+between different rendering medium.
+
+
+ex:
+%,em,vw,vh
+80vw
+
+<div> 50%
+
+	<div>
+
+
+	</div>
+</div>
+=================================================================
+Filter 
+-------
+selecter{
+
+	filter : filter prop(value) ;
+}
+
+1.blur 
+-------
+px 
+
+0px ---> original 
+
+>0px ---> it increase the blur effect 
+
+
+2.BRIGHTNESS 
+---------------------
+black coating 
+
+%
+
+0--> black 
+100 --> original 
+
+
+3.contrast 
+------------
+%
+
+gray coating 
+
+0-->
+
+
+4)gray-scale
+----------------
+%
+
+0---> original 
+
+
+50 --> gray-shade 
+
+100 -->full gray layer 
+
+
+5) hue-rotate 
+----------------
+120deg
+
+0---> original 
+
+120 --> green 
+
+240 ---> blue 
+
+360 ---> red 
+
+
+
+6)opacity 
+------------
+white layer 
+
+0%  ---> white 
+
+50 --> light white layer 
+
+100 --> original 
+
+
+7)invert
+----------
+%
+
+0---> original 
+
+50 --->full gray layer
+
+100 --> differnt colors 
+
+
+8 ) saturate 
+--------------
+%
+
+0---> black and white 
+
+50 --> light black and white 
+
+100 --> original 
+
+
+9) sepia 
+----------
+%
+
+0 --> original 
+
+50 ---> dark layer 
+
+100 ---> 
+fully dark 
+
+
+10 ) drop shadow 
+----------------------
+used to apply shadow 
+
+============================================================
+List property 
+----------------
+list-style-type --> none   (ol - 1 , A , a , i , I  ) , (ul - disc , circle , square )
+list-style-position --> outside , inside 
+list-style-image   -> url()
+
+shorthand property 
+-----------------------
+list-style:type position image 
+
+===========================================================
+Background property 
+-------------------------
+background-color   
+background-image -->url( image path )
+  
+background-repeat ---> repeat , no -repeat , repeat-x , repeat-y 
+background-size    ---> contain(y), cover(x,y) ,auto 
+background-position ---> top , bottom , center 
+background-attachment  --> fixed , local , scroll 
+
+linear gradient 
+============================================================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+        }
+        #background{
+                background: linear-gradient(to right, red,orange,yellow,green,blue,indigo,violet);;
+                height: 100vh;
+                width: 100%;
+        }
+        #background2{
+            height: 100vh;
+            width: 100%;
+            /* background-image: url(bg-1.webp); */
+            /* background-position: center; */
+            color: white;
+            background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)) , url(bg-1.webp) center;
+            background-attachment: fixed;
+        }
+        #background3{
+            height: 100vh;
+            width: 100%;
+            background-image: url(rose.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position : bottom
+        }
+    </style>
+
+</head>
+<body>
+     
+    <div id="background3">
+       hjxjhvnxfvn,km
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+    </div>
+     <section id="background2">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis dicta, illo possimus officiis obcaecati suscipit necessitatibus non fugit porro, ut pariatur. Hic quis quod, aut eligendi debitis atque possimus qui.</p>
+
+      </section>
+    
+    
+    <div id="background">
+        hcuihcxdki
+    </div>
+   
+
+</body>
+</html>
+============================================================================================
+flex property  -> parent property 
+-----------------
+1.display : flex ---> direction (row) 
+2. flex-wrap : default (no wrap)  , wrap , wrap-reverse
+3.flex-direction : row , column , row-reverse , column-reverse 
+4.justify-content : start,end,center,space-between, space-evenly,space-around
+direction row -->  flex , width 
+direction column --> (height , flex-wrap,flex)
+5. align-items :  start,end,center(height , width )
+6.align-content:start,end,center,space-between, space-evenly,space-around(height , width , flex-wrap)
+=====================================================================
+pseudo-element 
+--------------------
+
+selector :: pseudo element {
+
+
+}
+
+
+1.marker 
+2.selection 
+3.first-letter 
+4.first-line 
+5.before 
+6.after
+
+
+example 
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            font-family: monospace;
+        }
+        ul{
+            padding-left: 20px;
+        }
+        li::marker{
+            color: blue;
+        }
+        p::selection{
+            background-color: yellowgreen;
+        }
+        p::first-letter{
+            font-size: 30px;
+            color: blueviolet;
+        }
+
+        p::first-line{
+            color: red;
+        }
+        p::before{
+            content:"Hello..";
+            color: green;
+        }
+        p::after{
+            content: "Hi...";
+            color: palevioletred;
+        }
+    </style>
+</head>
+<body>
+    
+ 
+        <ul>
+            <li>one</li>
+            <li>two</li>
+            <li>Three</li>
+        </ul>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, animi, fugit commodi possimus voluptatum molestiae saepe itaque ab expedita blanditiis officiis nesciunt voluptas,
+     earum ipsam explicabo dolores quidem reiciendis perferendis.</p>
+</body>
+</html>
+
+===========================================
+
+selectors 
+-----------
+pseudo class 
+----------------
+symbol ->   : 
+
+link  ---> a 
+visited  --> a 
+hover 
+active 
+
+syntax
+--------
+selectors : pseudo-class property {
+
+}
+
+
+example 1
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a :link{
+            color: red;
+        }
+        a:visited{
+            color: green;
+        }
+        a:hover{
+            color: white;
+        }
+        a:active{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://www.google.co.in/">anchor tag</a>
+</body>
+</html>
+
+------------------------------------------------------------------------------------------------------------------------
+example 2
+--------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img:hover+p{
+            display: none;
+        }
+        li{
+            border: 1px solid black;
+            list-style-position: outside;
+            list-style-type: none;
+            list-style-image: url(flower.png);
+        }
+    </style>
+</head>
+<body>
+    
+    <div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQA/AMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAEBQMGAAIHAQj/xAA/EAACAQMDAgQCBwYEBQUAAAABAgMABBEFEiExQQYTIlFhcRQyUoGRobEjM0JiwdEVFiRyBzSC4fEmQ4PC8P/EABoBAAMBAQEBAAAAAAAAAAAAAAECAwAEBQb/xAAlEQACAgIBBAMBAAMAAAAAAAAAAQIRAyESBCIxQRNRYTIUM/D/2gAMAwEAAhEDEQA/AF9r4yTHIb8Kb2niU3AAjikJPwpbovhBU2vcDcw7Vc9O0e3gHEa9Ksv07lz9gkElxcjOwgUZDYSk7uacwW6KMBQKKVQBjFEfk0Ko4JUrW7eWOInBJpyVXHIoeaNJFKkUDKVs5pr2uTRytECyn3IpH9PmkO7zm4+NdKv/AA1bXj7mQZoJvB9t/CqioSxyu0dUckaopFrqs8Tj9ox56Zq3aVqLzqM5z8RTK38J2iDPlrmp5LC1sQN2AewAowxtPZucZaRPBJuAzxR0aZHFCQBMDIwD0NGoRGpIYEVUlL6R4w2njk1iANwVIPyqOOXfPz2qaY8bxxRA/ohugiLuNQiXBTng/GtdYmA8tUYEcUG0hE4GcYFYaMbQxkmWSHBwduelVyb/AFVx5a9jg04e+jls4YhbFZkGGkBGDjuPnVcaVrS+kdeRv6UUrJSnwqyxWVhbxAHaCaMFrb9dgoayui1sJZU2k9Ae9F2yGZJJ3lWOKP67MaA7pqwaXS7O6BUJ6xzyMfhU1mstmPKkOU7GpLWVZSrH0kk/hU7vGRzz8cUBeKs2DgcDvXk0SSodwBzxUIKldynI7VizYPJ4rB4iuXQoDMGCjrTmyhEEQC9AMVHdSiMAmsgu0ZeHH41jcdBgWvelD/SFA+tXokLdOlYnxZu7lvSOlBX119HhJQEn4d6YIgIryS1jfG4ZrAujlmtabrGtXG9oysSn0qTS/wDybqPsK7CbdPsr+FRsiA4wtNzJ/HCT2II7hGI2kfdR0Eqjqao2ja0kkA3Hmni6kix794x86B2Siki0pcoBwa1n1GKFfU4qh6l4sjtlIh9bY7VD4Slutd1Fri6Y+TEeEHeic7aujotvM8yhhnBokL7iooyqjC9AKH1HUorO3MkrgAe/egxkmya9uo7aMvIQoFeWtwlxCJEIKt0NUPUbm+16R0jJitz9X4058N2moQWgjFwpQdAVOQKBb4ajbLV5gVcnAApHfhZ3cHv9U1mrRazNbvHpxhkkx2JBApdpxuX0iFrlWW5g/Zy7hjkVgY1xkSabekSta3B+Cn2poI5JCqQ+p2B9I7Yqt6ohDC5i79T7Gmel6g00SyRyFJ4+461rLZIurQb52J432spX0sDxRxkyeDxjg0CDjEpXzsA7wzctnqfnWi3W5I3BCZyNuc4+dYnVsE1GQBoxk7w+CMdBWkkmLkAnquR8qG1GbciyZUncP1ry7vjc3SSCGOELHt2r1Y9z/wBqxZLwGBh5WR1oVY4zel5cEZ4U9693rjarbgcYbGK0tLoiS4GxGQjBdlyV57UUxJ41KrGJl3sCxwqivJXD5wCwAywJxQomjR0+kEiIn1kDOB2rSSWG5vpGtixhUBQx/iPc/LpWsPFeKHFqw25fHqw2Q3UGiGuurAEDGSDSUXqEyl4y6sCV2HG34/Ki9NSS5uUZ1zwNqn9aAHGlbGtvERGxb6zHNLdSuhaDc7Y9qfLCFXCEkD3pNr+kLqNq0bEjIxwaD8EoSV7KZr3iS4lxDE4CgfWBpDHr97HJlZm2/OgPEGi6po1wch5Lfsw5wKUrq0YwGQjiuTjJSuR0SyRqo6L1YeKbsMvmncueT8KvOnaxFdW6MhFcRh1H6RJsjB39lHeugeCtPuynmXLOATkAiqY3Ll+Cy4Tj+nRY5W2AnvUyymhFYAAM3QdalV0+2tdBxtImeQsMVCUBPWtiPYitCrfZ/Oiaj51t7maL925FGrd3s42GVgp9qFs7OV5BujI5p5FbiJRleaVuhcGOc13M1gscoMg9Kt3g2WOxtXVsBiTSmBC6BVGT2qK5gu7b1tDLGn2tpxQtnbDDBF5u9dhtbcu0gHHvVZS8n1y78yUHyV+qlV8JLezBXYnnpVtsIPoMA3DHFBNsrxjEY2wSBQEGAKMkZtnnIDuUZkVe3xx3pO0skjYjVmH8qk1HcXs9sJZoX8uVF9O73A6Ed6azONofR6nE+0zmTIbCyxgjaPmOh+FMJWX6OCwNxAMZKnLFc8/M1TtI1Mavb/SdOVra8UbrjTZeh9ygPUfmKY2F6Q7fRMxTZ9dq5x+FayPC1YwvLWwmONPuVlR1O63ZjuTHcZ/Sq2pl0y9BYERtk8/PFWm1vLNpZTcwuDIoyY8BlYZ/Ln8qgvrGHU7bY6bLkAkMwGT7Z9+KIcc+Paz2G4RtrjGDz/WoLoKrNsAwW4+OelLtE1AaTdzWmpWzSIQBx1Htj3ou4kWaFmUFELEJkjgfOtYeNS/BY2+a1dUUu8ZcYHbHP6VtLIPMjfIyyD9KVyy7XuEDEcBuDj4H9a9WfNvA4+xtJ+I4/pS2XURp5wXALcAbsfKtbKZ/ogjYKFciRjjnPXFK7i48xhGMLvAXr0zRkMn0iZIwMeacLjvWsLiTTTsAwGPUME56Vktwtta7V/eScD4e5ry+iFpdwK+Oc5U+w5JNLPpsurXMaRqNqgJGFHJUdCaIEhxYxtMArdCOaudhGLWIS3D5lYdT1AHQUi022WziR5mG+m0EdxdLK8Q2qoyxY8/9qKOfK796J7rUiqkxQE/EnApfbaxdSXghbS5wWHocEFTUE15bpGAH3uQcHv1/7V7BruoXd3bLLKrFGyqxp92T91YT42lpDB7P6RlbxFZj9YHoKX3ng/RrlcPZQn/ppyjbpHLHJ65okGtQjbRW7Pw5othME+ixROB6JMdaeR20aKAqAL2xSrxXKII4DnnBNKtB8Xojm2vv3WcCX7PwNZtIjPMoui2+Uv2aguLGKZCCSh7EGi96OiyROrxsMgqc5qJnxzjNZBTvZUtYN7YelZpASMqQetUy68T6/DOyR3pKj3UV0bxIUm09mPDx85rns1iskjMTgk0bKOPJDyXSIo0yF5pXPZ5lVOmTVqU+ZHilt7EIyW9qDRfH9BWnW1vDApjTLYzuqw2lxFKv0a7RCCMENyDVOsbwoME48s4PypmJgAdgJHVJOgHvxWQ00ZqXhyLTpjdWq/sWPT7B/tQ1rOJ7xoZpI1WPAwzZJ+7sKsFhqCXNvslwf4XBqp6zHFDefR7m3b0kmO5jOGC/1pX4Dit6kWyJLZ2VFktRuzh5AxHAziobqwE0ZdLeNgRzt7+3FVInULPJieO9gHfuPn3oqz19RwzS28g7ZyKyaC8ck7R7qWlvERLa20tvdJ0kRuh96ih1a3vGWHWQLS8Bwl4owrH+b2+fSn9trEjx8tHcp046/hUd5Z6VqaMksJhc/W9OCK1AUmtSQMJ5re5ihvsK7HEdwvRqbxzyM3kSrmROV56j3FVKew1HR4wtrKl/Yg5Fu5+rj2PVa9s9SjupfTO8M/T6PP6WX/a3Q1kxnFMd61bi7iLr+/TkH3A65oCLU55bKS33BYom3GJiNwJzwO5FST3BETQylkYDAYEgH5n41T7zUG+m8RbXLlCyAkA+34Z5oSkkMoqtm2qXwiufMXv9b5Hj9aFj1IbCh6q/TPQEV7daZ+1iaYTTFnMZ8shRjk5PU+1ZcTWd1uWaGNEteDIDtM45PBxz261z/IjPK06RoL8G4TrgHt8BTe/vbd5YhYbgiLncRgk0judKBtjd2DMsPqeNGGTIjHK7cdMCh2uJ4ZfJMZWbIXpwpIzRjKzRzRb7h7PcXF5OLWJy80gAkcn6q+1W3QtPSyh2xK0k2BkjGPjuP3dKSeG7U29v5w3BCDvlI+txzz8qeWmuz2vnrYQRSJIAN0v1UIzzn76vH9Nk5PSGL3cNupfIZz79vlSyS9vL15YYHk8uYASAHAIHvQO6FP30jXUg7DIX+5/KjoDqcp2Wds0XbAG2msCiorZJDayAbY8lj1bsKsWnWltYWkr+dFJO69N3PyFJItHvZJB9MlCjPqAO5h+PFErosUaIz30JYkjGMFfnWJZHy9jOG5zNJnpRvnDcMdKQCyt48Kb8FVJwYj+nHNLNR1qbRd0k8gu4drbWUgOG/hDDuPiKLlQrimrTAvHWupJq7Wkb8W6BT8zz/aq1aPks5PXnmkMk0097NdXDZaVy7H3JNTHUxGAq4rnnLkeJmVyLdZ+JbnSeIJAY+rRtytOoPHVnOv7bfbv9lhkfjXLJb53bIrI5HY8mtGbR0YMkorSOhal4khvo/KgbcCfUaWNdITkvj7qrkJZehokTNjk03yM6IdZF6kqOgpLt6HioNRbfbsVOCKDS5460LdXoVWBbjHvVZSSO5Rp2asWh2TsuEl9JNH2eqzJZyWLRxsjPuEpGWX5UihK3CFdxJH1RmpopMEZ6rwwpFItxTRYFuDbzBwOOhFe6yyz2fmZGR39qVrOZIW4PArDdKYGVjuXHSjZlH2E6Rp95dsHgiYRZwZOmf71Y/wDK9vcQq1/LgtwWjT1D7+h/D8ag0nWGnhxp/kyhAMxxD1J81NFHXmiO2ZZowM8PEQBRikSySm3ohTwvo1vGWWW/eVeVzLt5H+0CjJU0ORYvLFz5+7DKQQQO+4/2qM+IbVo2/wBQu4DPPGP7VOdYtlmlElyhZQcFPWGb5+1MRcZ+7Ins9Py2y4eP/cQR8+R/Wk+q+Gra+jLRtFOCOGHWn3+IQSp6ngOR7DitGe2kBb9lvbqU9P6Vgxckzlusf4toQMYlE8BOxYphuB+R6/gaEhkWOFr4syySnB8ss4VRwRz+vOM1bfHMSjT5XjkDccqw34/v99UWB/8AQRRmeeGR0YKQvpUjOQT7D3rmyr0PklVGXbNEkgAmZWdyGuH28nBGMc5oJpZZojuQMnIjVmJVB3x3z+XNHRwO1urz5Zim7zD6gVGQApwcd8/+KjW1n3OF814849OWz+Bz0Hf86EUvZzZZzTSiT2s5a6MjbpZZMQIsRKlfcgEYB5I749q01dIfLi1AtekBxE+/bgEDGMcHPbOK3dWS1lyQv7MneygHg4JTjcOBntmo9TmS6st8wdmJVonBBJAHqJx16fHApUt6HctD/S9Te92pFBI5H1fMf0g/7R93erJb6e8gD30xA+wvGKReFrLfaD6LMVDdQY+as0eg3UuwNdcN3YcV0I7bpBEL2trHIbaGM7FJJbtUU+uMN2JlTH2eeKHl8N3fOweauTnJI4/Cgbq0ls4ZGms2KtjLxK0uPuXmmtidi22GrqhuRNi4I8pNxUnlqWjUbmf9zFjjq9JxrWmSOUtEnnIODtTaM/M1sdXuWkCi3jgj7H6x/E0VGUiM+rwY/wBGEs1yyl7y8+jwjliMKBVZ1TUIJi6We8xZ9U0h9T/L2rPE8heJTI5bPuarLzsw2g8VOfa6OHN10siqOkOGheWHMeSKWMGSQq+as/g9o7iAxSY3Drmptf0dFUyIo+6qRxpRtHFCVyor8EauvxqYxlOcUJGpXgMaIEj4ALZ9qm3E9PDjcdmst00S9KOtbSaeFZZ7qO2Lcqj9SPehykduRNcqHkHMcR6E+5/tSy6v5Jp2eX1Me9Rk78HNn4yl2o6Jqatbxlx2qqT3klzceUpJyccV0KZ5o1K3OniWM90YGgBHoTSbjbi2m92ix+Yq8oWetTFcNhPHCrRHMg5x8K8aVZMzRgggete9PniG0tCVdfdDmq3exyW1yzxggE8gClceKKp2TxX8sCSLER5ZOQWGcU003T1eIXN67LH12Dgv8/hVZnm9JccL0x7Gjl1N7srH9NgLAACJm2H8D1+6hyHtJDu61eWCIQaXBDaRA/wgD9KCi8T65aOQb5J17JPGJV/Hr+dBBZVkDNt2njgZrU2jyvlOnvtxRtgqHsdDxi0nF1otlNkYLKWXP3YNSL4m0xyFOieUx4yJhgf1pNb6bJNKsKeuVjhUTlm+6rTpngKR0EuozlO/lRnp82/tTRUiUvijtgj6/ptowE2lm43fV8mXkfAit4vEb3Pp0nwo8rnp50hOPwq36d4X0y3WRobZW8s4Zm7nr360xaaG3jxGsYVhlTtPp/CnpnNLLFvSObarYeNNRtmVktdMtnBDR2yBW2ntk5PftiuaLILe6e3uYwqIuHQnJPIBAr6MuZBcoxXAjAyWYgADuflXIPGXh+S+ke+0uELbL0kPpaU+/wAB7UkoiSjyWvJXLG6EM1tLsdAoZAFbHHuR344ohL4eSJXIuSkhRTyojjPToeO39Kr8hmtpWWRfUM8kc159OI+soYgYPYH24+FS4kPk4j2a8ktyyq75jlJLyYYqhA4HX2H5UJp7wXWop9ISU2+WBaLPC/7R17UHbwXF1HtjgmLc8qDjnpkV1nwl4W023t45vJ3i4QSDzlOfiMe4PFMoDwi5v6CdOtNPs7VJfolu9tIAVlj5B56A/qPhTaH/AAuTAiZo29o36/gani0JLcmTRpzazPzJAwDxP81z+Y5pPqFsiOVvbd9PuBz5keXhb4ggZH3iqrR22pOh/HAwP7G+kypK7XOeR2INFRrdyvt8iOfgEkYBAqkmHUIlMtu4uIz/AO5G27PxyKwa7dRPmZZF4xn3o8gPE/TLFe6fpOoSM9zaGK6+r5jRjOB/OOT361XfEHh2fyS1gPOIHC7gCfkTwaYQ+K42UJKI2A67hg17c6zYSxE7zAw5V1ORn40ynSOefRKflHIdanlMrQTxyRSRHDxyDay/MHmlZGK7Xf6ZY+KNHia7jH0jy/Sy8SIemUPt32muSa1pVxpF69rPhsZKyKOHHy7HsR2+WCeacXdnn5enlif4SeG53i1BQh+t1rorRGe22sM5Fc00dlt7pZpWAUDvVln8XO4EGmwb3P8AE3SujDNKNM5WndoF1XTzbzF8qkfxpaLgDi2Uu/2sdKcrpNxeH6Tq90STz5S9qDvWhgBjt1VQOBipzhe/CO3HknOo2LmRjksSzt1JrwaeWGcVJCy+cuT3qy20ETQqeKWMaO/Hii9BNvrVxH0mbHs1FjXVmH+pt1fHdaRT3qxf8xCh/mHFbJPaSgERSge6nNazr7WOPNsJDuieSBz71HPJIVbdJHOoGeeDS7zLBeXa6X/481o1xp45D3TfKLFGw6BdQ8vY2Cye+fek3nrEoChizg5Ixj7jTLVLy1ZAIba6dsdZGAH5UlnB8wr5WxOo2tnHwqUtnN1E/oH+kyKyhCfuPX51aPDPhbUvE0gdCYrTI3Tyg8D+Udz+VSeDPCyX0gvdSUG3U4jiYYEh9z/KPzrrtvPbWVqqCRI4lGMfaNVjEhCGR7YR4Z8O6fosYtbFR5jLmS4lwWk+/wDp0pm1ykaku4bHQDpSKXVluVKWsTs2QFUL6dteSxeRH5+rXcNpAB/EwFVG+O/6Dbq+WRtqqW3EDjoTQ91LFaWhvdYuBZQJnkvkuTnoPjnoM1WL/wAdWNoy2uhQyXBV/wDmJ19EeepVOrH5kCoNE0y51/U/8U1mWWeOM5jWXGB7cDgD5UOS9FY43V+CzWJn8RKss9s9no4w0dtJ+8n7gyY4x/Lz8fgyv7aKaPym4XbySOFHXH61sbi1itoXjkYzMf3Q4CD2Ne7hK8cLbN7nLbuBiikTX2inSeBbe/L3Ey4MpJA9h7fhSS7/AOHCSXLBCEUQ8YHVsn+mK67GBtzgfhUIQeapwOQa3FG529oU6ToFnZxhY4UIIU/V6jHT5VHf2JspmEchWC4fdCzZ/Zy4xt+Tdvjx7Uzt5gltAx6oNh+akqf0oi6jiu4Htpk3xuMMK1G5uxFZ6iJyUfKTocOp6/8AijhOrBDOquozhupPzqu6nZXEM6puxdqP2Uva5Uf/AGA6j76hsNbyfKnGH/iX+1C0VeNNXEm1XwzmWS+0qV4WY+tIsqufmO9Vi8vtWsm/bSxzIOP9RGMj76u0DyvIDYAyljkx5/PFCX1va6tbl0QbyuCjdvu/Gs4pjRk1plJbWpSPVY2ZPvsb+9ZDr9xC+4WdtuHK4jxivdY0lrCNmhVkXsB/DVde51W2QsJgVHTfGppZRpWmRfWRg6nFouUPix9oWeyfbnd+zYdfeq740vo76OKW3ilALceamMHHb3FI/wDMuqK2I5YUPdlgUH8cUHd6jdXblriZ5m93bNTbtEM/WY5QaivJoI9w9bdO1FWt0toRsUD40vLP3r0E0FKvB5pYH1Z5FADkffS6aRvU55JoME1Mj8c9KLm5eSmPK8YHJdssgZeoo6LXpUQLk0NeWqsvmRde9LyjZ+qfwpkPHPPzZ0PxLFFFb7QuCRUWmoPJQUF4ovd1ykeeM8g070KxlmgSRwyIRwO5+VM1s9THK5yJTDuIXbmsbTGIbdhQOSfs08hjVYVR12oOgPXPvUbxxLnf9TqFPP41uJ0orOpabtgbYGGVxuHaqhIojnCTbmyRnHHHv+tdJv5FmUrkKmCWY1zvU1aa4aSNcRjp8anJEOoWrRf7XVk/w7ybJAE27S2cAUJ/maOzb9vHbSyL0eSZj+QrnjeZgAAgA9AaM0+z826CzptDjIJ9+1a2KuqlLtUS7TeN9YliIs5IbZO30aEIT/1Nk/hSG6urq9kMlzJJI5/idixz8zUqwALtA+rRmk2az3n7Q7FVS3PQnsK22dFDDw9o4lkXzASBjPxroVrsgiSNFKrjg9AcdaSacvkQqeM4wB7Cp57jy4xErM0rnAGeg68VaKoEk3obRypLIzjiOMEk/LvRttPFcNbywA7ZFLnzFwct8PlxVYuNRitL7SdHklVHvp1MhJ+pGBk5/wBxGKsU0YtdS8vgrtBBBzTWQbTdfQ2EhxIQMhR6sdqhuZvLkiHJyu4hTzjIzQ4uriNZVhKbZgA24Z2/EUHNc/8AqFIMkhbZQfmSf6YrE1BhLPGWuorfzFhYCQbsZOeGGOwyAfvqeG9mVVnh2bxlXVxkEUFcyiER3DYCRvskP8jcZ+7g1DBN5F88DNnfn0n8qA3C1QyvbVNRsWt5WPqXIccMrdmB7EGuURaoLvU59I1grb6tbM0QmX0rOR0+RPt+FdRhlIDIeqnjnpXIP+MGnCLxRDeIo23tuGJ/nU4P5baWRGc5Yu6I9t9Ru7CZRKxR1PDA4qz6G9vrd2Io5hDLEm4DON9cl0vxBPDCLbUla4gAwJOsiff3FO4LgOBcadPvTPVDyv8Aal5OJ1Y8sM67dSL3epGZ5rSbbIFO0OOQ3HTPvXMPGEc+m3flMpMEozE/v7j5irZpmtp5Qtbr0jOQfahPFUMeoaU0ZyZdxdD2yOhH5itJpoXqOmco/qOcIuRk9azIzjFMhpskaDzVwxGcGll0hilxU6PFszea2DGhhJyKYWsUEmC7kVlFsxEGrdGJPAptDbaai7myzfE1Be3UEaYiRRxVPirbF8mkGCPX0qQQQnn3pE91IzE5xXovJgMZqkJRiGi6aHo/+I3X+IX6Fos5hjP8eO5+FW/IVwI+WA5weFoZX2oRGwRAME44A9hQk956dkXCjv70ln0GPEoIOmvUjzjDv3PYUD5slw+AScnr2FCIWlfC5Nb30wt7OSOCUFyRuUfEHmtyKEWqXBmVbOAFkc4dsdSO3yqBdNQqMAFQOp71mlRkhZZQTGnPyHemmBtGVyxPalqwr9Eh0qLzc7OMZraezjCFVyCP4vb5Uzc4eT7hQ8nx7dBQaBSAoHW4X9qQkoyG+dPNCRUt2ccs74OfYUguY3hl3xcPjPwyPejLDU1MahfR7j296C0GO3stouFjRpHOFUcULFeRwRy6nefuk4Re7HsB8TSk3S3RLSv5dpH1J6sfYDvS7VNQfUZFGDHBGMRxe3xPxp+YZKlRBpd7LqHjKyu70+qW5XI7AEYCj4ciuoWyJBcOqce4z8OtcoQmG6huk+vA6yD3O0gj9K6SbxGuHdfqsAwPup5pk0cuLHKNpj6GQPKi55z+NLbx4WNtqkTo6y3DJkEEnaSp/DaaA1XWk03S7m8LZaNCIl93bpVS/wCHepRXKXWlXB/1LAzwk9z/ABAfr+NNaFlJRyJHS5wtxHPBLkxyoVIPPGKVvK5tI3c5ntyEkPXPsfvraC+BiUsTuUbT8KqPiXxKujeJLTeC1rNAUukX7JPBHxHWg3Q2RrGrZeY7oOYpV6Pwap3/ABPeOTT7KZusUzKPgCOf0FFx36x7USUSQyDfDIp4YfClniG6tr+IQXB4B3DPvRTti9TFfE2USGaKdtoFSSwT2Z+kWzMh7kd6OZLK1YlcZpfqWrLIhhiWmlFVs8ZSkncQiLXnbC3UAc/bj4NSvqzFNkDSHnOHH1TVeglCuC/Wt5Lkhs9vlXNTOr/LzKNWOp7qSd9zyEnHNCTxBuTWlpcKybiM+9TpPFOxVcg+1CmcjF01sP4RQZ3RnGSKfSwEH24oURRMWEvWmj5MpCwSSH+I1qST1JqWbakhC9KhJzTMcw1mKwc17QAdNuJGMojJ9I7UHkyXG1jxnoKysrH0YxuB5FgXjJDFwufhik9yx9+q/wBa8rKzB6GtpIUs5YVACSbA3HPWppD61HtzWVlFDMHY5efPZyPurQ8gk+1ZWUBQW94EfxbmlDgLesF4B5rKylYAoMzDDEkDp8K2X+tZWUBzyYYbjsaZWl7OLZRu6AqPkOle1lFDQ8i7xFdzT+XDI37NRuCj396q6Xc9hfJdWshjmhYOjDsRWVlb2eX1n9HUrq8lEayjAMsKSMAOASMnFc18T3MtxrM7StnZhR8B/wDjXtZTst1n+hf96PdG1a7gH0VXDQE5CNztPuPatdQu55XLPIc1lZQXk43JvpgAu8jYZjzVg0nTrYweYybmx3NZWVSHk4X4EurKEuiFAAoVmJXBrKyln5GMjdl6HFE2bsLkEHqaysrLyB+B5rzGOyt5E4Ynk0lklYpnPNZWUMn9CxAWJJJPWvKysrMcytx0rKygE//Z" alt="">
+        <p>Flower</p>
+    </div>
+
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+</body>
+</html>
+==============================================================
+outline property 
+-----------------------
+An outline is a line that is drawn around elements, OUTSIDE the borders, to make the element "stand out".
+
+outline-style - Specifies the style of the outline
+outline-color - Specifies the color of the outline
+outline-width - Specifies the width of the outline
+outline-offset - Adds space between the outline and the edge/border of an element
+outline - A shorthand property  (outline-width,outline-style (required) , outline-color)
+
+outline-offset : The outline-offset property adds a space between an outline and the edge/border of an element. 
+The space between an element and its outline is transparent.
+values: px
+==============================================================================================
+overflow property
+------------------------------
+The CSS overflow property controls what happens to content that is too big to fit into an area.
+
+overflow:
+visible - Default. The overflow is not clipped. The content renders outside the element's box
+hidden - The overflow is clipped, and the rest of the content is hidden
+scroll - Scrollbars are added. User must scroll to see all content
+auto - Similar to scroll, but adds scrollbars only when necessary
+
+overflow-x:
+overflow-y:
+==============================================================================================
+css variables 
+----------------
+variable creation syntax
+---------
+--variablename : value ;
+
+
+variable calling 
+------------------
+var(variablename)
+
+2)variable overriding 
+--------------------------
+--variablename : new value ; 
+
+example 
+----------
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root{
+            --box_border:1px solid black;
+            --box_width:120px;
+            --box_height:120px;
+            --box-background:rgb(176, 7, 66);
+        }
+
+        .container{
+           border: var(--box_border);
+           width: 60vw;
+           margin:auto;
+        }
+        #box1{
+            border: var(--box_border);
+            width: var(--box_width);
+            height: var(--box_height);
+            background-color: var(--box-background);
+        }
+        #box2{
+            --box_background:rgb(10, 151, 10);
+            border: var(--box_border);
+            width: var(--box_width);
+            height: var(--box_height);
+           background-color: var(--box_background);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Box1</p>
+        <div id="box1">
+
+        </div>
+        <p>Box2</p>
+        <div id="box2">
+            
+        </div>
+    </div>
+</body>
+</html>
+
+===========================================================
+
+
+Position property 
+---------------------
+The CSS position property defines the position of an element in a document. 
+This property works with the left, right, top, bottom and z-index properties to determine the final position
+of an element on a page.
+
+There are five values the position property can take. They are:
+---------------------------------------------------------------------------
+1.static 
+2.relative
+3.absolute 
+4.fixed
+5.sticky 
+
+1.static --> default
+==============
+This is the default value for elements. The element is positioned according to the normal flow of the document.
+ The left, right, top, bottom and z-index properties do not affect an element with position: static.
+
+2.relative
+=======
+Elements with position: relative remain in the normal flow of the document. But, unlike static elements,
+ the left, right, top, bottom and z-index properties affect the position of the element. An offset, based on the 
+values of left, right, top and bottom properties, is applied to the element relative to itself.
+
+3.absolute
+=======
+Elements with position: absolute are positioned relative to their parent elements. In this case, the element 
+is removed from the normal document flow. The other elements will behave as if that element is not in the
+document. No space is created for the element in the page layout. The values of left, top, bottom and right 
+determine the final position of the element.
+
+
+4.fixed
+=====
+Fixed position elements are similar to absolutely positioned elements. They are also removed from the
+ normal flow of the document. But unlike absolutely positioned element, they are always positioned relative 
+to the <html> element.
+
+5.sticky
+---------
+position: sticky is a mix of position: relative and position: fixed. It acts like a relatively positioned element
+until a certain scroll point and then it acts like a fixed element.
+
+==========================================================================================
+transition 
+-------------
+It is used to apply a smooth effect .
+
+1.transition-property : property name 
+2.tranistion-delay 
+3.transition-duration 
+4.transition-timing-function 
+
+shorthand property 
+------------------------
+transition : property   duration delay  timing-function
+==========================================================
+transform 
+-----------
+It is used to apply a 2d effect .
+
+1.translate 
+2.scale 
+3.skew
+4.rotate 
+
+1.translate 
+---------------
+px 
+transform:translate(),translateX(),translateY()
+
+i)translateX() -> +ve(right) , -ve(left)
+ii)translateY() -> +ve(bottom) , -ve(top)
+ii) translate() -> (x , y)
+
+x --> +  (right ) , - (left)
+y -->  + (bottom) , - (top) 
+
+2.scale 
+--------
+zoom 
+
+point value --> 1 (original image) 
+
+scaleX()
+scaleY()
+scale()
+
+
+3.rotate 
+---------
+deg 
+
+rotateX()
+rotateY()
+rotate()
+
+
+4.skew
+--------
+deg 
+
+skewX()
+skewY()
+skew()
+=======================================================
+Animation property 
+------------------------
+animation-name 
+animation-duration 
+animation-delay 
+animation-direction 
+animation-timing-function
+animation-iteration-count
+===========================================

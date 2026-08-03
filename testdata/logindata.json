@@ -1,0 +1,28 @@
+[
+
+{
+	"email":"priya_123@gmail.com",
+	"password":"priya123",
+	"validity":"valid"
+
+},
+{
+	"email":"InvalidEmail",
+	"password":"invalidPass",
+	"validity":"invalid"
+
+},
+{
+	"email":"anotherInvalidEmail",
+	"password":"anotherinvalidPass",
+	"validity":"invalid"
+
+},
+{
+	"email":"",
+	"password":"",
+	"validity":"invalid"
+
+}
+
+]

@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="5.355976000000001">
+<testsuite name="reportdemo.spec.ts" timestamp="2026-07-24T11:24:20.508Z" hostname="chromium" tests="2" failures="0" skipped="0" time="2.775" errors="0">
+<testcase name="google page title verification" classname="reportdemo.spec.ts" time="1.497">
+</testcase>
+<testcase name="google page url verification" classname="reportdemo.spec.ts" time="1.278">
+</testcase>
+</testsuite>
+</testsuites>

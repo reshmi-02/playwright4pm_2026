@@ -1,0 +1,117 @@
+
+Junit 
+-------
+Junit is an open source unit testing tool and used to test small / large unit of code 
+
+To run the junit test you dont have to create object and define the main method .
+
+Junit provides assertion library which is used to evaluate the result . (It will give some report)
+
+Annotation of junit are used to run the test method.
+
+It does not support private method 
+
+Before and after class should be static methods
+
+
+Note : add dependency Junit 4.12 version 
+
+------------------------------------------------------------------------------------------------------
+Annotations
+-----------------
+In junit , annotations are special markers that provide instructions to the framework on how to execute your tests, 
+allowing for setup, cleanup, and control over test execution flow.
+
+
+
+1.@Beforeclass
+	It is used to execute some statement before all the test case . 
+
+2.@Afterclass
+	It is used to execute some statement after all the test case . 
+
+3.@Before 
+	It will be execute before every @test annotation method . 
+
+4.@After
+	It will be execute after every @test annotation method . 
+
+5.@Test
+	It is used to execute the test cases.
+
+6.@Ignore 
+	It is used to ignore some statement during test execution 
+
+
+
+
+@before
+@test
+@after
+@before  
+@test 
+@after
+--------------------------------------------------------------------------------------------------------------------------
+Example
+----------
+
+package org.test;
+
+import org.junit.After;
+import org.junit.AfterClass;
+import org.junit.Before;
+import org.junit.BeforeClass;
+import org.junit.Ignore;
+import org.junit.Test;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class JunitTest {
+	WebDriver driver;
+	
+	@BeforeClass
+	public  static void beforeClass() {
+		// TODO Auto-generated method stub
+		System.out.println("before class");
+	}
+	
+	@AfterClass
+	public static void afterClass() {
+		// TODO Auto-generated method stub
+		System.out.println("after class");
+	}
+	
+	
+	@Before
+	public void before() {
+		 driver = new ChromeDriver();
+		driver.get("https://www.facebook.com/");
+	}
+	
+	@After
+	public void after() {
+		driver.quit();;
+	}
+	
+	@Ignore
+	@Test
+	public void test02() {
+		// TODO Auto-generated method stub
+		driver.findElement(By.id("email")).sendKeys("priya123");
+		driver.findElement(By.id("pass")).sendKeys("vbbc hjhv");
+		driver.findElement(By.name("login")).click();
+	}
+	
+	@Test
+	public void test01() {
+		// TODO Auto-generated method stub
+		driver.findElement(By.id("email")).sendKeys("ornaium123");
+		driver.findElement(By.id("pass")).sendKeys("fhjuk");
+		driver.findElement(By.name("login")).click();
+	}
+
+
+}
+
+==========================================================================
